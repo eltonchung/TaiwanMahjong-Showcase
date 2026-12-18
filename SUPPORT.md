@@ -20,6 +20,6 @@ TestFlight 測試者也可以透過 TestFlight 的回饋功能傳送問題。
 
 玩家資料、牌局與戰績保存在目前裝置。一般 iPhone 請橫向操作，iPhone Duo 另支援半摺桌面與書形配置。
 
-[返回產品介紹](README.md) · [查看遊戲畫面](GALLERY.md)
+[隱私權政策](PRIVACY.md) · [返回產品介紹](README.md) · [查看遊戲畫面](GALLERY.md)
 
-更新日期：2026 年 12 月 1 日。
+更新日期：2026 年 12 月 19 日。
